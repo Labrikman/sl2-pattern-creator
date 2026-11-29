@@ -2720,23 +2720,8 @@ const SlicerApp = () => {
           Built with ❤️ for the synth & guitar community. Free and open-source.
         </p>
         <p style={{ margin: 0 }}>
-          {/* Need more gear? Support this project by shopping through these
-          affiliate links at no extra cost to you: */}
-          Thank you BOSS for providing us with quality material, I hope this
+          Thank you for providing us with quality material, I hope this
           application will be useful and support your work
-          <br />
-          <a
-            href='https://www.boss.info/fr/products/sl-2/'
-            target='_blank'
-            rel='noopener noreferrer'
-            style={{
-              color: "#00e5ff",
-              textDecoration: "none",
-              marginLeft: "8px",
-            }}
-          >
-            BOSS
-          </a>
         </p>
       </div>
     </div>
